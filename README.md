@@ -47,6 +47,10 @@ export class SceneController extends Component {
 
 4. try it now
 
+## Screenshot
+
+![screenshot](screenshot.png)
+
 
 ## Assets from
 
